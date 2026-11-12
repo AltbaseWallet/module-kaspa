@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "abiVersion": 1,
+  "id": "kaspa",
+  "name": "Kaspa",
+  "ticker": "KAS",
+  "version": "0.1.9",
+  "kind": "utxo",
+  "networkId": "kaspa-mainnet",
+  "decimals": 8,
+  "capabilities": [],
+  "runtime": {
+    "type": "legacy"
+  },
+  "nativeRoute": "kaspa-wasm",
+  "coin": {
+    "id": "kaspa",
+    "name": "Kaspa",
+    "ticker": "KAS",
+    "explorerUrl": "https://explorer.kaspa.org",
+    "networkId": "kaspa-mainnet",
+    "supportsMemo": false,
+    "satsPerCoin": 100000000,
+    "walletEngine": "kaspa-utxo"
+  },
+  "icon": "icon.png"
+}
